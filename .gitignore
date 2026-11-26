@@ -1,0 +1,44 @@
+# Dependencias
+node_modules/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Compilaciones
+dist/
+build/
+
+# Pruebas
+coverage/
+playwright-report/
+test-results/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.zip
+*.bak
+
+# Certificados y claves privadas
+*.pem
+*.key
