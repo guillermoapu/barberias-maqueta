@@ -65,10 +65,12 @@ La portada y algunas fotografías editoriales son assets de Unsplash descargados
 
 **Navegador:** navegación anclada, menú móvil, filtros de productos, cantidad de consulta, copiar código y generación de enlaces WhatsApp. El formulario comprueba requeridos, fecha, día cerrado y horario y abre una solicitud editable para confirmar manualmente.
 
-**Solo demostración:** perfiles y nombre de negocio, precios referenciales, ubicación, fotografías, tarjeta con sellos, código y flujo de referidos. No existe persistencia, stock verificado, cita confirmada, canje, pago ni reward válido. El código `URBAN-DEMO01` no obtiene beneficios. La fecha local usa calendario del dispositivo.
+**Solo demostración:** perfiles y nombre de negocio, precios referenciales, ubicación, fotografías, tarjeta de fidelización, código y flujo de referidos. El Urban Loyalty Club permite simular 10 visitas, desbloquear y marcar como canjeado un corte gratis, y reiniciar la tarjeta. Guarda el estado solo en `localStorage` de ese navegador para mostrar continuidad al recargar; no sincroniza entre dispositivos ni valida visitas y el premio no es válido. El código `URBAN-DEMO01` tampoco obtiene beneficios. La fecha local usa calendario del dispositivo.
+
+Para personalizar el Club, edita `loyaltyDemo` en `src/config/business.ts`: nombre demostrativo, cantidad de sellos y recompensa. Las reglas sin dependencias están en `src/lib/loyalty.ts`; el componente y animaciones están en `src/components/loyalty/urban-loyalty-club.tsx` y al final de `src/app/globals.css`. `localStorage` usa versión y una clave separada por nombre comercial; el control **Nueva tarjeta** reinicia solo el navegador actual. En una implementación real se requeriría validar visitas y canjes en un backend seguro.
 
 Metadatos de demo llevan `noindex`; no hay reseñas estructuradas ni datos de local real. No se almacenan credenciales ni hay API/backend.
 
 ## Estado V1.1
 
-Resultados ejecutados y limitaciones de entorno están documentados en `RELEASE_VALIDATION_V1_1.md`. npm necesita acceso a `registry.npmjs.org`; en Windows, una librería nativa SWC quedó bloqueada durante el intento de `npm ci`, por lo que cierre la aplicación que retenga el handle y vuelva a ejecutar `npm ci` antes de usar scripts localmente.
+La evolución interactiva del programa de fidelización está descrita en `RELEASE_VALIDATION_V1_2.md`; la base anterior permanece en `RELEASE_VALIDATION_V1_1.md`.

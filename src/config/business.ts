@@ -5,7 +5,7 @@ export const barberConfig = {
   theme: { primary: "#101113", surface: "#191B1E", elevated: "#24272B", text: "#F5F2ED", muted: "#A6A7AA", accent: "#D65A3A", border: "#33363A" },
   hours: [{ days: "Lunes — Sábado", time: "10:00 — 20:00" }, { days: "Domingo", time: "Cerrado" }],
   schedule: { opensAt: "10:00", closesAt: "20:00", intervalMinutes: 30, closedWeekdays: [0], closedDaysLabel: "domingo", bookingSummary: "Lunes a sábado · 10:00 — 20:00" },
-  loyaltyDemo: { memberName: "Mateo R.", stampsEarned: 6, stampsTotal: 10, reward: "1 corte de recompensa", disclaimer: "Tarjeta conceptual. Sellos y recompensa sin validez comercial." },
+  loyaltyDemo: { memberName: "Mateo R.", stampsTotal: 10, reward: "1 corte de cabello gratis", disclaimer: "Tarjeta conceptual. Sellos y recompensa sin validez comercial." },
   referralDemo: { code: "URBAN-DEMO01", disclaimer: "Código ilustrativo, no válido para obtener recompensas.", steps: ["Comparte tu código", "Tu amigo lo presenta", "Servicio validado por el equipo", "Sello adicional ilustrativo"] },
   features: { services: true, products: true, bookings: true, loyaltyDemo: true, referralsDemo: true },
   socials: [] as { label: string; url: string }[],
