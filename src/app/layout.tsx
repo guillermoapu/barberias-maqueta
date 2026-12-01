@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import { barberConfig } from "@/config/business";
+import { AdminDemoProvider } from "@/components/admin/demo-provider";
 import "./globals.css";
 
 const businessIsDemo = barberConfig.brand.name === "Urban Barber Studio";
@@ -25,5 +26,5 @@ const themeStyle = {
 } as CSSProperties;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang={barberConfig.locale}><body style={themeStyle}>{children}</body></html>;
+  return <html lang={barberConfig.locale} data-scroll-behavior="smooth"><body style={themeStyle}><AdminDemoProvider>{children}</AdminDemoProvider></body></html>;
 }
